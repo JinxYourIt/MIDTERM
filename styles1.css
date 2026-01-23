@@ -80,6 +80,8 @@ form {
     gap: 10px;
     max-width: 800px;
     width: 100%;
+    /*auto horizontal margins*/
+    margin: 0 auto;
 }
 
 /*input areas and button*/
@@ -175,4 +177,5 @@ footer {
     to { opacity: 1; }
 
 }
+
 
