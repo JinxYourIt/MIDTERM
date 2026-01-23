@@ -1,0 +1,169 @@
+/*body element*/
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    animation: fade-in 1s ease-in; /* fade-in effect */
+}
+/*header element*/
+header {
+    background-color: #638bb6;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/*nav unordered list*/
+nav ul {
+    list-style: none;
+    /*flexbox, content centered, padding 0, margin 10px gap 20px*/
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 10px;
+    gap: 20px;
+    /*allow wrapping in flexbox*/
+    flex-wrap: wrap;
+}
+
+/*anchor list items in unordered list*/
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+    /*background color transition*/
+    transition: background-color 0.3s;
+    /*border radius of 3px*/
+    border-radius: 3px;
+}
+
+/*list item hover effect*/
+nav ul li a:hover {
+    background-color: #0056b3;
+}
+
+/*blog section*/
+section#blog {
+    /*default is vertical flexbox, goes to row when screen is wide enough*/
+    display: flex;
+    flex-direction: column;
+    /*center aligned, gap and padding specs*/
+    gap: 20px;
+    align-items: center;
+    padding: 20px;
+}
+
+/*articles of blog section*/
+section#blog article {
+    border:1px solid #1d1b1b;
+    padding: 15px;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 5px;
+}
+
+/*contact section specs*/
+section#contact {
+    /*flexbox, column, center aligned*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+}
+
+/*contact form*/
+form {
+    /*flexbox, default direction: column*/
+    display: flex;
+    flex-direction: column;
+    /*gap of 10px, will never exceed 800px in width*/
+    gap: 10px;
+    max-width: 800px;
+    width: 100%;
+}
+
+/*input areas and button*/
+input, textarea, button {
+    /*padding font size specs, transition of border color*/
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #000000;
+    width: 100%;
+    transition: border-color 0.3s;
+}
+
+/*button size and alignment*/
+button {
+    width: max-content;
+    align-self: flex-end;
+}
+
+/*when hovering, border turns blue*/
+input:hover, textarea:hover {
+    border-color: #007BFF;
+}
+
+/*button turns gray on hover*/
+button:hover {
+    background-color: #bbc0c5;
+}
+
+/*footer*/
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #333;
+    color: #fff;
+}
+
+/*Media Query: Phone*/
+@media screen and (max-width: 767px) {
+    /*blog and nav list flex box direction is column*/
+    section#blog {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    form{
+        max-width: 600px;
+    }
+}
+
+/*Media Query: Tablet*/
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    /*flex direction changes to row, allowing for wrapping*/
+    section#blog {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    /*articles will sit side by side horizontally*/
+    section#blog article {
+        width: 45%;
+    }
+}
+
+/*Media Query: Desktop*/
+@media screen and (min-width: 1025px) {
+    /*row flex direction, centered content*/
+    section#blog {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    /*articles will sit side by side*/
+    section#blog article {
+        width: 48%;
+    }
+}
+
+/*keyframes fade-in*/
+@keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
