@@ -61,16 +61,15 @@ section#blog article {
     max-width: 600px;
     border-radius: 5px;
 }
-
-/*contact section specs*/
+/*contact section inclusive of flexbox, column flex direction, center aligned items*/
 section#contact {
-    /*flexbox, column, center aligned*/
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 20px;
-    text-align: center;
+    padding: 20px; 
+    width: 100%;
 }
+
 
 /*contact form*/
 form {
@@ -88,8 +87,10 @@ input, textarea, button {
     /*padding font size specs, transition of border color*/
     padding: 10px;
     font-size: 1em;
+    box-sizing: border-box;
     border: 1px solid #000000;
     width: 100%;
+    padding: 10px;
     transition: border-color 0.3s;
 }
 
@@ -174,3 +175,4 @@ footer {
     to { opacity: 1; }
 
 }
+
