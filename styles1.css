@@ -159,9 +159,15 @@ footer {
     section#blog article {
         width: 45%;
     }
-    form{
-        max-width:650px;
+    /*form specs for smaller screen*/
+    section#contact form{
+        max-width:300px;
+        width:100%;
         margin: 0 10px;
+    }
+    /*center button*/
+    section#contact button{
+    align-self: center;
     }
 }
 
@@ -185,6 +191,7 @@ footer {
     to { opacity: 1; }
 
 }
+
 
 
 
