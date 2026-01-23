@@ -71,6 +71,7 @@ section#contact {
     padding: 20px;
     width: 100%;
     text-align: center;
+    box-sizing: border-box;
 }
 
 
@@ -85,7 +86,7 @@ form {
     max-width: 600px;    
     /*auto horizontal margins*/
     margin: 0 auto;      
-    padding: 0 10px;      
+    padding: 0;      
     box-sizing: border-box; 
 }
 }
@@ -143,7 +144,7 @@ footer {
     /*decrease form size on smaller screens*/
     form {
         max-width: 90%;
-        padding: 0 5px;
+        padding: 0;
 }
 }
 
@@ -191,8 +192,3 @@ footer {
     to { opacity: 1; }
 
 }
-
-
-
-
-
