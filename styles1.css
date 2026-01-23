@@ -63,12 +63,14 @@ section#blog article {
 }
 /*contact section inclusive of flexbox, column flex direction, center aligned items*/
 section#contact {
+    /*black border for box*/
+    border: 1px solid #333;
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 20px; 
+    padding: 20px;
     width: 100%;
-    margin: 0 auto;
+    text-align: center;
 }
 
 
@@ -77,23 +79,27 @@ form {
     /*flexbox, default direction: column*/
     display: flex;
     flex-direction: column;
-    /*gap of 10px, will never exceed 800px in width*/
+    /*gap of 10px, will never exceed 600px in width*/
     gap: 10px;
-    max-width: 800px;
     width: 100%;
+    max-width: 600px;    
     /*auto horizontal margins*/
-    margin: 0 auto;
+    margin: 0 auto;      
+    padding: 0 10px;      
+    box-sizing: border-box; 
+}
 }
 
 /*input areas and button*/
-input, textarea, button {
-    /*padding font size specs, transition of border color*/
-    padding: 10px;
-    font-size: 1em;
-    box-sizing: border-box;
-    border: 1px solid #000000;
+input, textarea {
+    /*fills width of form*/
     width: 100%;
+    /*10px padding, font is 1rem size*/
     padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #000;
+    border-radius: 3px;
+    box-sizing: border-box;
     transition: border-color 0.3s;
 }
 
@@ -101,6 +107,7 @@ input, textarea, button {
 button {
     width: max-content;
     align-self: flex-end;
+    transition: background-color 0.3s;
 }
 
 /*when hovering, border turns blue*/
@@ -134,10 +141,10 @@ footer {
     }
 
     /*decrease form size on smaller screens*/
-    form{
-        max-width: 550px;
-        margin: 0 10px;
-    }
+    form {
+        max-width: 90%;
+        padding: 0 5px;
+}
 }
 
 /*Media Query: Tablet*/
@@ -178,6 +185,7 @@ footer {
     to { opacity: 1; }
 
 }
+
 
 
 
