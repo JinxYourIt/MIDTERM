@@ -123,14 +123,16 @@ footer {
     section#blog {
         flex-direction: column;
     }
-
+    /*nav ul will present as column*/    
     nav ul {
         flex-direction: column;
         gap: 10px;
     }
 
+    /*decrease form size on smaller screens*/
     form{
-        max-width: 600px;
+        max-width: 550px;
+        margin: 0 10px;
     }
 }
 
@@ -145,6 +147,10 @@ footer {
     /*articles will sit side by side horizontally*/
     section#blog article {
         width: 45%;
+    }
+    form{
+        max-width:650px;
+        margin: 0 10px;
     }
 }
 
@@ -166,4 +172,5 @@ footer {
 @keyframes fade-in {
     from { opacity: 0; }
     to { opacity: 1; }
+
 }
